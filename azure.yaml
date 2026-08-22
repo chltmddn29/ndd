@@ -1,0 +1,8 @@
+name: paper2lab
+metadata:
+  template: paper2lab@0.0.1
+services:
+  web:
+    project: .
+    host: appservice
+    language: js
